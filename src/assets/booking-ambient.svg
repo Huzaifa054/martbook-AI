@@ -1,0 +1,27 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="a" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1170 310) rotate(132) scale(780 620)">
+      <stop stop-color="#6366F1" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#090B14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="b" x1="340" y1="170" x2="1260" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity=".03"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="35"/></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="#080B15"/>
+  <rect width="1600" height="1000" fill="url(#a)"/>
+  <g opacity=".22" filter="url(#blur)">
+    <circle cx="320" cy="240" r="190" fill="#7C3AED"/>
+    <circle cx="1360" cy="760" r="240" fill="#4F46E5"/>
+  </g>
+  <g opacity=".14" stroke="url(#b)">
+    <path d="M0 180H1600M0 340H1600M0 500H1600M0 660H1600M0 820H1600"/>
+    <path d="M160 0V1000M380 0V1000M600 0V1000M820 0V1000M1040 0V1000M1260 0V1000M1480 0V1000"/>
+  </g>
+  <g opacity=".22" stroke="#A5B4FC" stroke-width="2">
+    <rect x="910" y="170" width="380" height="310" rx="28"/>
+    <path d="M950 250H1250M970 300H1040M1070 300H1140M1170 300H1240M970 350H1040M1070 350H1140M1170 350H1240M970 400H1040M1070 400H1140M1170 400H1240"/>
+  </g>
+</svg>
